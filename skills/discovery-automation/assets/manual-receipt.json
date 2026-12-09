@@ -1,0 +1,21 @@
+{
+  "instruction_id": "REPLACE-actual-receipt-id",
+  "kind": "manual-receipt",
+  "action_key": "REPLACE exact ledger key",
+  "binding": {
+    "action_key": "REPLACE exact ledger key",
+    "revision": 1,
+    "fingerprint": "REPLACE exact reviewed fingerprint",
+    "evidence_digest": "REPLACE exact ledger evidence digest"
+  },
+  "target": "REPLACE exact action target",
+  "reviewer": "REPLACE actual person",
+  "reviewer_role": "founder",
+  "authority": "REPLACE actual instruction reference",
+  "notes": "REPLACE actual implementation report; this is not prior execution authority",
+  "synthetic": false,
+  "at": "REPLACE actual timezone-aware timestamp",
+  "evidence_file": "/absolute/private/actual-receipt.txt",
+  "excerpt": "REPLACE exact excerpt in supplied evidence",
+  "actual_cost_usd": null
+}

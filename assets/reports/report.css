@@ -1,0 +1,54 @@
+/* ScaleBob A4 editorial system. Colors from the approved Plum & Acid foundation. */
+:root{--plum:#372633;--ivory:#F5EFE8;--acid:#E8F75B;--lilac:#B6A9CF;--rule:rgba(55,38,51,.25)}
+*{box-sizing:border-box}
+@page{size:A4;margin:13mm 16mm 14mm;
+@bottom-left{content:"Founder-led GTM.\A Built around your business.";white-space:pre;font:400 8pt/1.3 Manrope,sans-serif;color:#372633;vertical-align:middle}
+@bottom-right{content:"ScaleBob / " counter(page);font:500 8pt/1.3 "IBM Plex Mono",monospace;color:#372633;vertical-align:middle}
+}
+html{background:#fff;color:var(--plum)}
+body{margin:0;font:400 10pt/1.35 Manrope,Arial,sans-serif;font-synthesis:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{max-width:178mm;margin:12mm auto;overflow-wrap:anywhere}
+.masthead{background:var(--ivory);padding:2mm 3mm 3mm;display:flex;align-items:center;justify-content:space-between;gap:8mm;padding-bottom:3mm;border-bottom:.4mm solid var(--plum);position:relative}
+.masthead:after{content:"";position:absolute;bottom:-.7mm;left:0;width:15mm;height:1.1mm;background:var(--acid)}
+.wordmark{display:block;width:34mm;height:auto;aspect-ratio:510/130;object-fit:contain}
+.edition{font:500 8pt/1.5 'IBM Plex Mono',monospace;letter-spacing:.055em;text-transform:uppercase;text-align:right}
+.title-block{margin:3mm 0 2mm;break-inside:avoid}
+.eyebrow{font:500 8pt/1.4 'IBM Plex Mono',monospace;letter-spacing:.07em;text-transform:uppercase;margin:0 0 1.5mm}
+h1{font-size:21pt;font-weight:800;line-height:1.13;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere}
+.subtitle{font-size:12pt;line-height:1.3;font-weight:700;margin:1.5mm 0 0}
+.metadata{font:500 8pt/1.45 'IBM Plex Mono',monospace;margin-top:2mm;overflow-wrap:anywhere}
+h2{font-size:10.5pt;font-weight:700;line-height:1.3;margin:0 0 1.8mm;break-after:avoid}
+h3{font-size:10pt;font-weight:700;line-height:1.35;margin:0 0 1mm;break-after:avoid}
+p{margin:0 0 1mm;orphans:3;widows:3}
+ul,ol{margin:0 0 1mm;padding-left:4mm}
+li{margin:0 0 1mm;orphans:3;widows:3}
+strong{font-weight:700}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:.2mm;text-underline-offset:.5mm}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+code,.evidence-ref{font:500 8pt/1.5 'IBM Plex Mono',monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:8pt}
+.section{margin:3mm 0 0}
+.section-heading{display:flex;align-items:baseline;gap:2.5mm}
+.section-number{font:500 8pt/1 'IBM Plex Mono',monospace;color:var(--plum);border-bottom:1mm solid var(--lilac);padding-bottom:.5mm;min-width:5mm}
+.intro{margin-bottom:2mm}
+.report-intelligence .intro>p:first-child,.report-execution .intro>p:first-child,.report-automation .intro>p:first-child{font:500 8pt/1.4 "IBM Plex Mono",monospace}
+.report-automation .limits{break-inside:avoid}
+.limits{border-top:.25mm solid var(--rule);padding-top:2.4mm;margin-top:3mm}
+.label{font-weight:700}
+.field-evidence{font-size:9pt}
+.field-evidence .label{font:500 8pt 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.03em}
+.action-group{margin-top:2.5mm}
+.action-group>h3{font:500 8pt/1.4 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.05em;border-bottom:.25mm solid var(--lilac);padding-bottom:1mm}
+.action{padding:1.8mm 0;border-bottom:.2mm solid var(--rule);break-inside:avoid}
+.action h4{margin:0 0 .8mm;font:700 10pt/1.3 Manrope,Arial,sans-serif}
+.action .action-state{font:500 8pt/1.4 'IBM Plex Mono',monospace;margin-bottom:1mm}
+.action .action-binding{font:500 8pt/1.4 'IBM Plex Mono',monospace;margin-bottom:0}
+.empty-states{font:500 8pt/1.5 'IBM Plex Mono',monospace;margin:2mm 0}
+.review-boundary{font-size:9pt;line-height:1.4;margin-top:2mm}
+.report-footer{margin-top:3mm;padding-top:1.5mm;border-top:.3mm solid var(--plum);display:flex;justify-content:space-between;gap:6mm;font-size:8pt;line-height:1.4;break-inside:avoid}
+.report-footer .folio{font-family:'IBM Plex Mono',monospace;font-weight:500;text-align:right}
+.asset-notices{font-size:9pt;margin-top:8mm;border-top:1px solid var(--rule);padding-top:3mm}
+.asset-notices pre{font:400 9pt/1.4 Manrope,Arial,sans-serif}
+.masthead-dark{background:var(--plum);color:var(--ivory);padding:3mm 4mm}
+@media print{.report-footer{display:none}.sheet{max-width:none;margin:0}.asset-notices{display:none}a{text-decoration:none}.section{break-inside:auto}h1,h2,h3,h4{break-after:avoid}body{background:#fff}}
+@media screen and (max-width:740px){.sheet{margin:7mm 5mm}.masthead{gap:4mm}.edition{font-size:7pt}h1{font-size:21pt}.report-footer{flex-wrap:wrap}}

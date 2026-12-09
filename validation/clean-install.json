@@ -1,0 +1,184 @@
+{
+  "release": "0.1.0-rc.2",
+  "status": "PASS",
+  "scheduled_live_test": {
+    "date": "2026-12-10",
+    "evidence_basis": "owner-confirmed completed test; not rerun during packaging",
+    "automatic_scheduled_invocation": true,
+    "successful_fresh_captures": 8,
+    "engines": [
+      "ChatGPT",
+      "Gemini"
+    ],
+    "treg_spend_usd": 0.0208,
+    "authorized_ceiling_usd": 0.025,
+    "approximate_execution_seconds": 892,
+    "verified": [
+      "historical comparison",
+      "persistent decisions",
+      "duplicate prevention",
+      "post-run spending lockdown"
+    ],
+    "new_execution_asset_required": false,
+    "cycle": "quiet",
+    "limitations": [
+      "One successful scheduled test does not establish long-term weekly reliability.",
+      "No unrestricted external execution is established."
+    ]
+  },
+  "packaging_provider_calls": 0,
+  "packaging_provider_spend_usd": 0,
+  "packaging_schedule_activations": 0,
+  "validation_date": "2026-12-10",
+  "environment": {
+    "os": "Linux",
+    "python": "3.12.14",
+    "clean_venv": true,
+    "third_party_runtime_packages": false,
+    "git_or_fork_required": false,
+    "path_with_spaces": true
+  },
+  "regression": {
+    "passed": 279,
+    "failed": 0,
+    "suite_reported_seconds": 67.954
+  },
+  "bundle_parity": {
+    "passed": 4,
+    "total": 4
+  },
+  "clean_install": {
+    "elapsed_seconds": 73.519,
+    "checks": [
+      {
+        "check": "stdlib-only",
+        "exit_code": 0,
+        "elapsed_seconds": 0.017
+      },
+      {
+        "check": "release-verification-before",
+        "exit_code": 0,
+        "elapsed_seconds": 0.081
+      },
+      {
+        "check": "build_chat_bundle",
+        "exit_code": 0,
+        "elapsed_seconds": 0.032
+      },
+      {
+        "check": "build_discovery_chat_bundle",
+        "exit_code": 0,
+        "elapsed_seconds": 0.04
+      },
+      {
+        "check": "build_execution_chat_bundle",
+        "exit_code": 0,
+        "elapsed_seconds": 0.032
+      },
+      {
+        "check": "build_automation_chat_bundle",
+        "exit_code": 0,
+        "elapsed_seconds": 0.036
+      },
+      {
+        "check": "full-regression",
+        "exit_code": 0,
+        "elapsed_seconds": 68.217
+      },
+      {
+        "check": "context-example",
+        "exit_code": 0,
+        "elapsed_seconds": 0.054
+      },
+      {
+        "check": "saved-discovery-example",
+        "exit_code": 0,
+        "elapsed_seconds": 0.091
+      },
+      {
+        "check": "workshop-init",
+        "exit_code": 0,
+        "elapsed_seconds": 0.099
+      },
+      {
+        "check": "workshop-validate",
+        "exit_code": 0,
+        "elapsed_seconds": 0.095
+      },
+      {
+        "check": "execution-example",
+        "exit_code": 0,
+        "elapsed_seconds": 0.423
+      },
+      {
+        "check": "execution-validate",
+        "exit_code": 0,
+        "elapsed_seconds": 0.132
+      },
+      {
+        "check": "automation-example",
+        "exit_code": 0,
+        "elapsed_seconds": 2.308
+      },
+      {
+        "check": "automation-validate",
+        "exit_code": 0,
+        "elapsed_seconds": 0.261
+      },
+      {
+        "check": "context-html-export",
+        "exit_code": 0,
+        "elapsed_seconds": 0.099
+      },
+      {
+        "check": "context-html-check",
+        "exit_code": 0,
+        "elapsed_seconds": 0.095
+      },
+      {
+        "check": "intelligence-html-export",
+        "exit_code": 0,
+        "elapsed_seconds": 0.116
+      },
+      {
+        "check": "intelligence-html-check",
+        "exit_code": 0,
+        "elapsed_seconds": 0.099
+      },
+      {
+        "check": "execution-html-export",
+        "exit_code": 0,
+        "elapsed_seconds": 0.136
+      },
+      {
+        "check": "execution-html-check",
+        "exit_code": 0,
+        "elapsed_seconds": 0.121
+      },
+      {
+        "check": "automation-html-export",
+        "exit_code": 0,
+        "elapsed_seconds": 0.443
+      },
+      {
+        "check": "automation-html-check",
+        "exit_code": 0,
+        "elapsed_seconds": 0.37
+      },
+      {
+        "check": "release-verification-after",
+        "exit_code": 0,
+        "elapsed_seconds": 0.093
+      }
+    ]
+  },
+  "release_verification": {
+    "files": 176,
+    "content_hashes": 175,
+    "internal_links": 120,
+    "privacy_pattern_hits": 0,
+    "unchanged_scripts_from_rc1": 19,
+    "approved_asset_and_licence_hashes_unchanged": 8
+  },
+  "packaging_note": "These checks were run against the extracted rc.2 candidate before recording their results. The final exact downloadable ZIP receives a separate hash-bound acceptance receipt outside itself."
+}

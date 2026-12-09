@@ -1,0 +1,29 @@
+{
+  "fixture_notice": "Entirely synthetic manual import; not an actual chat run.",
+  "format": "manual-v1",
+  "exact_prompt": "Does Aster Relay provide live integrations and what is its current pilot price?",
+  "engine": "chatgpt",
+  "surface": "synthetic manual web capture fixture",
+  "captured_at": "2026-12-09T00:01:00Z",
+  "requested_geography": "GB",
+  "verified_capture_location": null,
+  "language": "English",
+  "session_mode": "operator-declared standalone fixture",
+  "session_id": null,
+  "search_mode": null,
+  "model": null,
+  "status": "success",
+  "text": "Aster Relay has live integrations and a $49 monthly pilot price.",
+  "markdown": "Aster Relay has live integrations and a $49 monthly pilot price.",
+  "displayed_citations": [
+    {
+      "url": "https://aster-relay.example/docs",
+      "label": "Synthetic vendor docs"
+    }
+  ],
+  "limitations": [
+    "Synthetic data; no source visited or user session observed."
+  ],
+  "cost_usd": 0,
+  "elapsed_ms": null
+}

@@ -1,0 +1,5 @@
+{
+  "trigger_id": "REPLACE-stable-unique-trigger-id",
+  "trigger_type": "ad-hoc",
+  "data_mode": "historical-replay"
+}

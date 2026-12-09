@@ -1,0 +1,12 @@
+{
+  "evidence_id": "X003",
+  "locator": "https://community.example/checklists",
+  "publisher": "Fictional community",
+  "accessed_on": "",
+  "access_status": "blocked",
+  "snapshot_ref": "",
+  "sha256": "",
+  "evidence_excerpt": "",
+  "limitations": "Synthetic blocked access; no inspected content or eligibility.",
+  "attribution": ""
+}

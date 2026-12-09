@@ -1,0 +1,24 @@
+{
+  "fixture_notice": "Entirely synthetic manual import; not an actual chat run.",
+  "format": "manual-v1",
+  "exact_prompt": "How can a UK onboarding operations lead reduce confusion about who owns the next customer handoff?",
+  "engine": "chatgpt",
+  "surface": "synthetic manual web capture fixture",
+  "captured_at": "2026-12-09T00:01:00Z",
+  "requested_geography": "GB",
+  "verified_capture_location": null,
+  "language": "English",
+  "session_mode": "operator-declared standalone fixture",
+  "session_id": null,
+  "search_mode": null,
+  "model": null,
+  "status": "success",
+  "text": "Use named owners for each handoff and a shared checklist. Review blocked tasks daily.",
+  "markdown": "Use named owners for each handoff and a shared checklist. Review blocked tasks daily.",
+  "displayed_citations": [],
+  "limitations": [
+    "Synthetic data; no source visited or user session observed."
+  ],
+  "cost_usd": 0,
+  "elapsed_ms": null
+}

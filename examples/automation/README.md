@@ -1,0 +1,11 @@
+# Entirely synthetic orchestration example
+
+Run `python3 scripts/build_automation_example.py --output /tmp/new-synthetic-automation` from the toolkit. Generated data stays outside Git. The builder uses the existing fictional Aster Relay context/W1/W2 fixture and the same Workflow 3 init/start/resume path as real historical replay. No paid calls, actual company approval, production change or new model-generated answers occur.
+
+- Prior/current fictional observations include one distinct matched draw, a reserialized same-capture replay, changed prompt and failed branded answer. Only the distinct eligible pair enters a denominator; unknown model/session conditions limit it. Saved fixture capture dates remain fictional, while generation/checkpoint timestamps record actual execution time.
+- Cycle 1 ingests prepared assets and records clearly synthetic approve/defer/reject controls. A separate exact-version local authorization copies supported reviewed bytes into a confined sandbox; actual byte readback creates verification evidence. Duplicate resume changes no files.
+- Cycle 2 introduces changed fingerprints, preserves unchanged work and suppresses changed rejected/deferred candidates. An injected failure after comparison resumes without repeating completed checkpoints, spend or execution.
+- An entry-point collection request with an explicitly fictional zero-dollar allowance stops at budget exhaustion before any call. A quiet final cycle reuses the same history and gives an explicit no-new-work reason.
+- `tests/test_discovery_automation.py` separately exercises budget exhaustion including reservations/credit balance, actual unknown-charge reconciliation, stale/revoked approvals, source/path/hash failures and operator-reported receipts.
+
+Inspect `example-results.json`, the current/archived recurring briefs and all append-only ledgers. The source W2 remains not-executed; W3 records actual synthetic local execution separately. This demonstrates file coordination and safe local effects, not product benchmarks, real founder approval, factual certification or deployed recurrence. See the participant quick-start for a bounded timed subprocess test and the scheduling reference for a future authorized Linux setup.

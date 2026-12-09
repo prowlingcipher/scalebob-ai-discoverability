@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0",
+  "run_id": "synthetic-onboarding-001",
+  "company_id": "aster-relay",
+  "canonical_domain": "aster-relay.example",
+  "profile_version": "2",
+  "context_schema_version": "0.1",
+  "context_status": "approved",
+  "scope": "Synthetic onboarding handoff discovery for UK operations leads",
+  "exploratory": true,
+  "synthetic": true,
+  "created_at": "2026-12-09T14:15:49.595578+00:00",
+  "status": "exploratory-evidence-review",
+  "engines": [
+    "chatgpt",
+    "gemini"
+  ],
+  "aliases": [
+    "Aster Relay",
+    "aster-relay.example"
+  ],
+  "frozen_hashes": {
+    "context/company-profile.md": "3522dee537a1ead508d3b275b5a9fdd2ae4ec4cc6a6518fe9075032d86add3d1",
+    "context/evidence/fictional-materials.md": "cbac276c76e071c17eb70fc69cad978040d69b1f6432c59727178623cbbbc69d",
+    "context/review-questions.md": "8c5ffa20f26ab954829443a9adafbec9595cf742edf4f62c210e01bd5a4c2328",
+    "context/sources.csv": "1133b13df3efada98156e173ff96b182da0ce872f974a8df77cc6212580e7ad2",
+    "buyer-prompts.csv": "5ce44c869eec8d04298c98ec77ecb45a0583e23fe6d86466f85e86f05addc0b7"
+  },
+  "external_context_evidence": [],
+  "prompt_fingerprint": "5ce44c869eec8d04298c98ec77ecb45a0583e23fe6d86466f85e86f05addc0b7",
+  "observations": [
+    {
+      "observation_id": "O001",
+      "raw_ref": "raw/150f3db464bb6590de52d677eeca0c26e8cd6c24b11c29cc0b27493bc3236bb1.json",
+      "raw_sha256": "150f3db464bb6590de52d677eeca0c26e8cd6c24b11c29cc0b27493bc3236bb1",
+      "normalized_ref": "captures/O001.json",
+      "normalized_sha256": "445489df7aa9280d8c16e73b274092f11552ff8f6c5430a9302168d1acb420aa"
+    },
+    {
+      "observation_id": "O002",
+      "raw_ref": "raw/0bf4376ea34267d8c017fb155c9c9c7a3f126aff49252b9874c1c9c33a5c6649.json",
+      "raw_sha256": "0bf4376ea34267d8c017fb155c9c9c7a3f126aff49252b9874c1c9c33a5c6649",
+      "normalized_ref": "captures/O002.json",
+      "normalized_sha256": "7df7a2adc7faa3ce32f89335369dcb6a1e8c9a164944d7bf131dd71f777027ae"
+    },
+    {
+      "observation_id": "O003",
+      "raw_ref": "raw/ceb2714f8ac9a1b8a8c15ddb68d4bf0b3d4dc962a7f3226deae1dbdd4c1a503a.json",
+      "raw_sha256": "ceb2714f8ac9a1b8a8c15ddb68d4bf0b3d4dc962a7f3226deae1dbdd4c1a503a",
+      "normalized_ref": "captures/O003.json",
+      "normalized_sha256": "4d33137e271e65cd79929624624fe811b040353c0cc78b8300c5b32ca10ed0ba"
+    },
+    {
+      "observation_id": "O004",
+      "raw_ref": "raw/4eae62b2051ba6aad142f024bf80dd90a6adfe75bf96ebf9381a4ea6831ca4e7.json",
+      "raw_sha256": "4eae62b2051ba6aad142f024bf80dd90a6adfe75bf96ebf9381a4ea6831ca4e7",
+      "normalized_ref": "captures/O004.json",
+      "normalized_sha256": "13dfc67cba549077904bda7487a7a7185eefdc8d8165b22da5b538a60b9d4b3b"
+    }
+  ],
+  "evidence": {
+    "E001": {
+      "path": "evidence/E001.txt",
+      "sha256": "e7c3c517c178195bff7f4bd8ba22827e71e17395729e981690888dc7bb395088",
+      "url": "https://guide.example/onboarding",
+      "publisher": "Synthetic Guide",
+      "accessed_on": "2026-12-09",
+      "access_status": "supplied",
+      "registered_at": "2026-12-09T14:15:49.989760+00:00"
+    }
+  },
+  "reviewed_observations": [
+    "O001",
+    "O002",
+    "O003",
+    "O004"
+  ],
+  "reports": [
+    {
+      "path": "reports/discovery-report-001.md",
+      "sha256": "d82ad46ca714bcf6106c21400137e1448a90b0e9b29d6c1a998c92abe19f3ca5",
+      "created_at": "2026-12-09T14:15:49.602045+00:00",
+      "input_fingerprint": "647cc3a6af6f6a87c6d126155fe858dfb1678daa458d4279189159cc50821cce",
+      "findings_sha256": "6975f162ec6eea6886c63c8ce62a5bb418713e66966ea2f3795e3caf62a0e55a",
+      "citations_sha256": "018bf8c3f537fbb1df9163e699878623887fa4679713cd6a0f2c6bec6ce85596"
+    },
+    {
+      "path": "reports/discovery-report-002.md",
+      "sha256": "5e81f46fde5f8d8c91c6b82a2aa3302f6251fc0a906a45fb0cfbb2dc927dec27",
+      "created_at": "2026-12-09T14:15:50.378077+00:00",
+      "input_fingerprint": "5c17f694a7a73957249c5f4625ad0a4895c1bcd3d77a5d2d3158197554f06064",
+      "findings_sha256": "352526b7c14d7e8a22f57e9190f42e0ab59ed085b58598bfc781fa64596eb67c",
+      "citations_sha256": "ce8e89bc450b17c5786ba2bded67cb62f9a66372d46524b46a9a74c8a1498090"
+    }
+  ],
+  "parent_run_id": null,
+  "limitations": [
+    "Structural checks do not establish facts, human approval, consent or session isolation.",
+    "No demand measurement; no causal attribution or general visibility score."
+  ],
+  "counts": {
+    "planned_pairs": 16,
+    "attempted": 4,
+    "failed": 0,
+    "no-answer": 0,
+    "success": 4,
+    "partial": 0,
+    "completed_pairs": 4,
+    "success_without_citations": 1,
+    "known_cost_usd": 0,
+    "cost_unknown_records": 0,
+    "known_elapsed_ms": 2000,
+    "latency_unknown_records": 2,
+    "groups": [
+      {
+        "engine": "chatgpt",
+        "stage": "category",
+        "prompt_class": "unbranded",
+        "planned_pairs": 2,
+        "attempted": 1,
+        "success": 1,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 1,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      },
+      {
+        "engine": "chatgpt",
+        "stage": "problem",
+        "prompt_class": "unbranded",
+        "planned_pairs": 2,
+        "attempted": 1,
+        "success": 1,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 1,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      },
+      {
+        "engine": "chatgpt",
+        "stage": "constraint",
+        "prompt_class": "unbranded",
+        "planned_pairs": 2,
+        "attempted": 0,
+        "success": 0,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 0,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      },
+      {
+        "engine": "chatgpt",
+        "stage": "brand-factual",
+        "prompt_class": "branded",
+        "planned_pairs": 1,
+        "attempted": 0,
+        "success": 0,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 0,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      },
+      {
+        "engine": "chatgpt",
+        "stage": "brand-criterion",
+        "prompt_class": "branded",
+        "planned_pairs": 1,
+        "attempted": 1,
+        "success": 1,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 1,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      },
+      {
+        "engine": "gemini",
+        "stage": "category",
+        "prompt_class": "unbranded",
+        "planned_pairs": 2,
+        "attempted": 1,
+        "success": 1,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 1,
+        "owned_ordinary_link_answers": 1,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 1
+      },
+      {
+        "engine": "gemini",
+        "stage": "problem",
+        "prompt_class": "unbranded",
+        "planned_pairs": 2,
+        "attempted": 0,
+        "success": 0,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 0,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      },
+      {
+        "engine": "gemini",
+        "stage": "constraint",
+        "prompt_class": "unbranded",
+        "planned_pairs": 2,
+        "attempted": 0,
+        "success": 0,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 0,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      },
+      {
+        "engine": "gemini",
+        "stage": "brand-factual",
+        "prompt_class": "branded",
+        "planned_pairs": 1,
+        "attempted": 0,
+        "success": 0,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 0,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      },
+      {
+        "engine": "gemini",
+        "stage": "brand-criterion",
+        "prompt_class": "branded",
+        "planned_pairs": 1,
+        "attempted": 0,
+        "success": 0,
+        "partial": 0,
+        "failed": 0,
+        "no-answer": 0,
+        "reviewed_success": 0,
+        "owned_ordinary_link_answers": 0,
+        "owned_manual_displayed_citation_answers": 0,
+        "owned_provider_source_candidate_answers": 0
+      }
+    ],
+    "brands": [
+      {
+        "engine": "chatgpt",
+        "stage": "category",
+        "brand": "aster relay",
+        "mentions": 1,
+        "recommendations": 0,
+        "conditional": 0,
+        "denominator": 1
+      },
+      {
+        "engine": "chatgpt",
+        "stage": "category",
+        "brand": "handoff harbor",
+        "mentions": 1,
+        "recommendations": 1,
+        "conditional": 0,
+        "denominator": 1
+      },
+      {
+        "engine": "gemini",
+        "stage": "category",
+        "brand": "aster relay",
+        "mentions": 1,
+        "recommendations": 0,
+        "conditional": 0,
+        "denominator": 1
+      },
+      {
+        "engine": "gemini",
+        "stage": "category",
+        "brand": "handoff harbor",
+        "mentions": 1,
+        "recommendations": 0,
+        "conditional": 1,
+        "denominator": 1
+      }
+    ]
+  }
+}

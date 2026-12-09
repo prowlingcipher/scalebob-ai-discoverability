@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "company_id": "replace-company-id",
+  "synthetic": false,
+  "context": {
+    "schema_version": "0.1",
+    "profile_version": "REPLACE actual",
+    "canonical_domain": "REPLACE actual",
+    "profile_sha256": "REPLACE computed actual hash"
+  },
+  "scope": "REPLACE bounded reviewed company scope",
+  "mode": "workshop",
+  "commercial_scope": {
+    "product": "REPLACE actual or explicitly unknown",
+    "icp": "REPLACE actual or explicitly unknown",
+    "market": "REPLACE actual or explicitly unknown",
+    "language": "REPLACE actual or explicitly unknown",
+    "conversion": "REPLACE actual or explicitly unknown"
+  },
+  "core_prompts": [
+    {
+      "prompt_id": "P001",
+      "text_sha256": "REPLACE computed exact prompt SHA256",
+      "prompt_class": "unbranded"
+    }
+  ],
+  "collection_settings": [
+    {
+      "engine": "REPLACE actual engine and every normalized request field"
+    }
+  ],
+  "cadence": {
+    "enabled": false,
+    "timezone": "UTC",
+    "schedule": null,
+    "authorization_ref": null
+  },
+  "authorization": {
+    "accepted_by": "MISSING actual owner reference",
+    "accepted_at": "REPLACE actual timezone-aware date",
+    "reference": "MISSING actual authority",
+    "valid_until": null,
+    "revoked": false,
+    "live_collection": false,
+    "per_cycle_usd": 0,
+    "period_limit_usd": 0,
+    "period_start": null,
+    "period_end": null
+  },
+  "paused": false,
+  "delivery": {
+    "method": "private-file",
+    "external_enabled": false
+  },
+  "external_execution_enabled": false,
+  "synthetic_local_execution_enabled": false,
+  "failure_policy": {
+    "automatic_paid_retries": false,
+    "provider_substitution": false,
+    "credit_purchase": false
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "fixture_notice": "Entirely synthetic schema fixture; no provider call or actual engine answer.",
+  "request": {
+    "endpoint_id": "cloro.ai-search.gemini.scrape",
+    "params": {
+      "prompt": "What handoff checklist tools should a small UK B2B onboarding team consider?",
+      "country": "GB",
+      "include": {
+        "markdown": true,
+        "html": true
+      }
+    }
+  },
+  "started_at": "2026-12-09T00:00:00Z",
+  "finished_at": "2026-12-09T00:00:01Z",
+  "elapsed_ms": 1000,
+  "response": {
+    "structuredContent": {
+      "endpoint_id": "cloro.ai-search.gemini.scrape",
+      "call_id": "synthetic-gemini",
+      "status": 200,
+      "cost_usd": 0,
+      "body": {
+        "success": true,
+        "result": {
+          "text": "For a small team using handoff checklists, Aster Relay is worth evaluating for named task owners. Handoff Harbor may suit teams that need guided assignment. Verify product claims before deciding.",
+          "markdown": "For a small team using handoff checklists, Aster Relay is worth evaluating for named task owners. Handoff Harbor may suit teams that need guided assignment. Verify product claims before deciding.\n\n[Guide one](https://guide.example/onboarding#:~:text=guided) [Guide two](https://guide.example/onboarding#:~:text=assignment) [Vendor docs](https://aster-relay.example/docs?utm_source=fixture)",
+          "sources": [
+            {
+              "position": 1,
+              "label": "Synthetic guide passage one",
+              "url": "https://guide.example/onboarding#:~:text=guided",
+              "description": "Fictional snippet."
+            },
+            {
+              "position": 2,
+              "label": "Synthetic guide passage two",
+              "url": "https://guide.example/onboarding#:~:text=assignment",
+              "description": "Fictional snippet."
+            },
+            {
+              "position": 3,
+              "label": "Synthetic Aster docs",
+              "url": "https://aster-relay.example/docs?utm_source=fixture",
+              "description": "Fictional vendor claim."
+            }
+          ],
+          "citationPills": [
+            {
+              "url": "https://guide.example/onboarding#:~:text=guided",
+              "label": "Synthetic guide passage one",
+              "position": 1,
+              "citationPillId": 0
+            },
+            {
+              "url": "https://guide.example/onboarding#:~:text=assignment",
+              "label": "Synthetic guide passage two",
+              "position": 2,
+              "citationPillId": 0
+            },
+            {
+              "url": "https://aster-relay.example/docs?utm_source=fixture",
+              "label": "Synthetic Aster docs",
+              "position": 3,
+              "citationPillId": 0
+            }
+          ],
+          "html": "https://capture.example/gemini.html"
+        }
+      }
+    }
+  }
+}

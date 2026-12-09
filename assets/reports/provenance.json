@@ -1,0 +1,31 @@
+{
+  "asset_set": "scalebob-approved-report-assets",
+  "logo_approval": "25 November 2026 launch update supersedes earlier direction-only notes",
+  "provenance_note": "Owner-approved assets; full original source provenance is retained in private audit records.",
+  "files": {
+    "manrope-regular.woff2": {
+      "sha256": "5ff942f52e2fd5de3ce03956bbe3aa13a6b493b49a5294f8539a139e6e6c0215"
+    },
+    "manrope-bold.woff2": {
+      "sha256": "a81e6f0de0096f539b6dc3a9c2f57e55c0fdbfe1d81c1538eb4f17adbfe032d5"
+    },
+    "manrope-extrabold.woff2": {
+      "sha256": "15e66579ae89183ff041e23b8000930039736204a27494326bbc8da3bb2425d9"
+    },
+    "ibm-plex-mono-medium.woff2": {
+      "sha256": "90f0e31fbe9ed5ee059d16b8a721eadb1ba79ecff50d75106fa4f89615773dcc"
+    },
+    "Manrope-OFL.txt": {
+      "sha256": "d6a309fcfb963d329a93baf9df66fa5f3c23a4be2b5f67edf24d6cafecde12ac"
+    },
+    "IBM-Plex-Mono-OFL.txt": {
+      "sha256": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f"
+    },
+    "scalebob-logo-light.svg": {
+      "sha256": "7d8d7199a42e88cb57198894559131e11b4a4b8719d2f2c2840b2cb93c0a3765"
+    },
+    "scalebob-logo-dark.svg": {
+      "sha256": "ab91033b46fe633eed6c5e516a1e39a8ef3409e075851b080e9f3fa69fe7cd09"
+    }
+  }
+}

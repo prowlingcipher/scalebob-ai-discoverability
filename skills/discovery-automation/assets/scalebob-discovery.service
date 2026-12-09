@@ -1,0 +1,11 @@
+# TEMPLATE ONLY. Replace paths and test on your own authorized host before installation.
+[Unit]
+Description=ScaleBob private founder-supervised discovery cycle
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/you/toolkit
+ExecStart=/usr/bin/python3 /home/you/toolkit/scripts/discovery_trigger.py --config /home/you/private-company/adapter.json --job /home/you/private-company/scheduled-job.json --scheduled --execute
+TimeoutStartSec=3700
+Restart=no
+UMask=0077

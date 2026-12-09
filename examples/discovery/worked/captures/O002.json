@@ -1,0 +1,159 @@
+{
+  "observation_id": "O002",
+  "prompt_id": "P001",
+  "exact_prompt": "What handoff checklist tools should a small UK B2B onboarding team consider?",
+  "repeat_index": 1,
+  "target_market": "UK",
+  "turn": 1,
+  "provider_captured_at": null,
+  "captured_at": "2026-12-09T00:00:01Z",
+  "capture_location": null,
+  "model": null,
+  "language": null,
+  "session_id": null,
+  "personalization": null,
+  "search_mode": null,
+  "requested_search_mode": null,
+  "requested_geography": "GB",
+  "retrieved_links": null,
+  "displayed_citations": [],
+  "provider_sources": [
+    {
+      "position": 1,
+      "label": "Synthetic guide passage one",
+      "url": "https://guide.example/onboarding#:~:text=guided",
+      "description": "Fictional snippet.",
+      "row_id": "O002:S001"
+    },
+    {
+      "position": 2,
+      "label": "Synthetic guide passage two",
+      "url": "https://guide.example/onboarding#:~:text=assignment",
+      "description": "Fictional snippet.",
+      "row_id": "O002:S002"
+    },
+    {
+      "position": 3,
+      "label": "Synthetic Aster docs",
+      "url": "https://aster-relay.example/docs?utm_source=fixture",
+      "description": "Fictional vendor claim.",
+      "row_id": "O002:S003"
+    }
+  ],
+  "citation_pills": [
+    {
+      "url": "https://guide.example/onboarding#:~:text=guided",
+      "label": "Synthetic guide passage one",
+      "position": 1,
+      "citationPillId": 0,
+      "row_id": "O002:C001"
+    },
+    {
+      "url": "https://guide.example/onboarding#:~:text=assignment",
+      "label": "Synthetic guide passage two",
+      "position": 2,
+      "citationPillId": 0,
+      "row_id": "O002:C002"
+    },
+    {
+      "url": "https://aster-relay.example/docs?utm_source=fixture",
+      "label": "Synthetic Aster docs",
+      "position": 3,
+      "citationPillId": 0,
+      "row_id": "O002:C003"
+    }
+  ],
+  "markdown_links": [
+    {
+      "label": "Guide one",
+      "url": "https://guide.example/onboarding#:~:text=guided",
+      "raw_destination": "https://guide.example/onboarding#:~:text=guided",
+      "markdown_start": 197,
+      "markdown_end": 257,
+      "syntax": "inline",
+      "row_id": "O002:L001"
+    },
+    {
+      "label": "Guide two",
+      "url": "https://guide.example/onboarding#:~:text=assignment",
+      "raw_destination": "https://guide.example/onboarding#:~:text=assignment",
+      "markdown_start": 258,
+      "markdown_end": 322,
+      "syntax": "inline",
+      "row_id": "O002:L002"
+    },
+    {
+      "label": "Vendor docs",
+      "url": "https://aster-relay.example/docs?utm_source=fixture",
+      "raw_destination": "https://aster-relay.example/docs?utm_source=fixture",
+      "markdown_start": 323,
+      "markdown_end": 389,
+      "syntax": "inline",
+      "row_id": "O002:L003"
+    }
+  ],
+  "image_links": [],
+  "provider_entities": null,
+  "follow_up_form": null,
+  "hosted_html_url": "https://capture.example/gemini.html",
+  "gateway_call_id": "synthetic-gemini",
+  "elapsed_ms": 1000,
+  "cost_usd": 0,
+  "error": null,
+  "capture_mode": "treg-import",
+  "status": "success",
+  "engine": "gemini",
+  "surface": "provider-described web capture",
+  "surface_provenance": "Treg catalog; consumer UI not independently observed",
+  "provider": "cloro",
+  "gateway": "treg",
+  "endpoint_id": "cloro.ai-search.gemini.scrape",
+  "location_provenance": "requested country only; capture location unknown",
+  "request_settings": {
+    "prompt": "What handoff checklist tools should a small UK B2B onboarding team consider?",
+    "country": "GB",
+    "include": {
+      "markdown": true,
+      "html": true
+    }
+  },
+  "session_mode": "standalone request; upstream freshness unknown",
+  "capture_time_provenance": "client return time",
+  "client_started_at": "2026-12-09T00:00:00Z",
+  "client_finished_at": "2026-12-09T00:00:01Z",
+  "model_field_present": false,
+  "raw_answer": "For a small team using handoff checklists, Aster Relay is worth evaluating for named task owners. Handoff Harbor may suit teams that need guided assignment. Verify product claims before deciding.",
+  "markdown": "For a small team using handoff checklists, Aster Relay is worth evaluating for named task owners. Handoff Harbor may suit teams that need guided assignment. Verify product claims before deciding.\n\n[Guide one](https://guide.example/onboarding#:~:text=guided) [Guide two](https://guide.example/onboarding#:~:text=assignment) [Vendor docs](https://aster-relay.example/docs?utm_source=fixture)",
+  "provider_map": null,
+  "provider_result_fields": [
+    "text",
+    "markdown",
+    "sources",
+    "citationPills",
+    "html"
+  ],
+  "displayed_citations_provenance": "unknown; source/pill metadata is not verified UI evidence",
+  "provider_success": true,
+  "transport_status": 200,
+  "mcp_is_error": null,
+  "routing_metadata": {
+    "served_via": null,
+    "upstream_failed": null,
+    "routed_tool": null,
+    "suggestion": null,
+    "replayed": null
+  },
+  "limitations": [
+    "Model, verified geography, provider capture time, actual search execution, upstream session isolation and personalization may be unknown.",
+    "Source records, citation pills and Markdown links are distinct; source support and hosted HTML were not inspected.",
+    "Provider entities are candidates; no recommendations or ordinal ranks were inferred."
+  ],
+  "no_citations": false,
+  "prompt_class": "unbranded",
+  "stage": "category",
+  "prompt_language": "English",
+  "capture_artifact_ref": "raw/0bf4376ea34267d8c017fb155c9c9c7a3f126aff49252b9874c1c9c33a5c6649.json",
+  "raw_sha256": "0bf4376ea34267d8c017fb155c9c9c7a3f126aff49252b9874c1c9c33a5c6649",
+  "imported_at": "2026-12-09T14:15:49.757156+00:00",
+  "synthetic": true
+}

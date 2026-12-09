@@ -1,0 +1,11 @@
+ScaleBob report identity and supplied assets
+
+Source: owner-approved ScaleBob report asset set. Approved-file hashes are supplied in provenance.json; full original source provenance is retained in private audit records.
+The 25 November 2026 launch approval supersedes direction-only logo notes.
+SVG wordmarks are copied byte-for-byte from the approved launch assets.
+
+The ScaleBob wordmarks, name and brand identity are not licensed under the toolkit MIT license. ScaleBob retains ownership and applicable trademark rights. The owner permits redistribution of the approved assets as part of this toolkit and their use/embedding for operating the toolkit and producing its reports. Preserve this notice and provenance; keep the approved artwork intact apart from proportional sizing and selecting the supplied light/dark variant. This does not grant unrestricted identity use or imply endorsement, partnership or certification. Uses outside the toolkit/report purpose require separate permission. See BRAND-USE.md in the toolkit for the full notice; this paragraph travels with exported reports.
+
+Manrope and IBM Plex Mono font files are unmodified supplied WOFF2 files, renamed only at filesystem level. Both remain under SIL Open Font License 1.1, not MIT. Preserve Manrope-OFL.txt and IBM-Plex-Mono-OFL.txt when redistributing/embedding the fonts. The IBM reserved font name is Plex. No font outlines, internal names or weights were modified.
+
+The toolkit's presentation code and CSS remain covered by MIT. This does not relicense supplied brand artwork, fonts or private report evidence. Asset-use permission is not approval to publish this release candidate.

@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "status": "limited",
+  "coverage_limitations": "Entirely synthetic example. Research structure tested, not actual demand.",
+  "seeds": [
+    {
+      "topic": "Customer onboarding handoff ownership",
+      "context_claim_ids": [
+        "C004",
+        "C008"
+      ],
+      "rationale": "Fictional ICP and handoff problem."
+    }
+  ],
+  "attempts": [
+    {
+      "source": "Fictional supplied fixture",
+      "status": "supplied",
+      "outcome": "Two synthetic signals available for demonstration.",
+      "artifact": "evidence/synthetic.json"
+    }
+  ],
+  "signals": [
+    {
+      "source": "Fictional supplied research fixture",
+      "locator": "https://research.example/onboarding",
+      "retrieved_at": "2026-12-09T12:00:00Z",
+      "access_status": "supplied",
+      "artifact": "evidence/synthetic.json",
+      "limitations": "Entirely synthetic; no actual provider or public discussion was accessed.",
+      "demand_limitations": "Fictional numbers for tests only; not observed AI conversations.",
+      "signal_id": "Q001",
+      "kind": "search-keyword",
+      "observed_text": "customer onboarding checklist",
+      "demand_indicators": [
+        {
+          "metric": "Google keyword volume",
+          "value": 50,
+          "unit": "estimated searches/month",
+          "geography": "UK synthetic",
+          "period": "unknown averaging period",
+          "methodology": "Synthetic provider-estimate fixture",
+          "basis": "search-derived",
+          "limitations": "Fictional; not real or AI conversation volume.",
+          "evidence_excerpt": "\"volume\": 50"
+        }
+      ]
+    },
+    {
+      "source": "Fictional supplied research fixture",
+      "locator": "https://research.example/onboarding",
+      "retrieved_at": "2026-12-09T12:00:00Z",
+      "access_status": "supplied",
+      "artifact": "evidence/synthetic.json",
+      "limitations": "Entirely synthetic; no actual provider or public discussion was accessed.",
+      "demand_limitations": "Fictional numbers for tests only; not observed AI conversations.",
+      "signal_id": "Q002",
+      "kind": "public-question",
+      "observed_text": "How can a UK onboarding operations lead reduce confusion about who owns the next customer handoff?",
+      "question_origin": "Fictional test discussion; no human respondent.",
+      "demand_indicators": []
+    }
+  ],
+  "selections": [
+    {
+      "prompt_id": "P001",
+      "wording": "constructed-from-evidence",
+      "signal_ids": [
+        "Q001"
+      ],
+      "commercial_relevance": "Fictional handoff clarity and practical adoption.",
+      "selection_rationale": "Tests traceability; evidence does not imply measured demand.",
+      "limitations": "Synthetic wording and evidence, never actual buyer research."
+    },
+    {
+      "prompt_id": "P002",
+      "wording": "directly-observed",
+      "signal_ids": [
+        "Q002"
+      ],
+      "commercial_relevance": "Fictional handoff clarity and practical adoption.",
+      "selection_rationale": "Tests traceability; evidence does not imply measured demand.",
+      "limitations": "Synthetic wording and evidence, never actual buyer research."
+    },
+    {
+      "prompt_id": "P005",
+      "wording": "inferred",
+      "signal_ids": [],
+      "commercial_relevance": "Fictional handoff clarity and practical adoption.",
+      "selection_rationale": "Tests traceability; evidence does not imply measured demand.",
+      "limitations": "Synthetic wording and evidence, never actual buyer research."
+    },
+    {
+      "prompt_id": "P008",
+      "wording": "inferred",
+      "signal_ids": [],
+      "commercial_relevance": "Fictional handoff clarity and practical adoption.",
+      "selection_rationale": "Tests traceability; evidence does not imply measured demand.",
+      "limitations": "Synthetic wording and evidence, never actual buyer research."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Private working data (keep outside repo whenever possible)
+private/
+workshop-private/
+attendee-starter-packs/
+starter-packs/
+company-context/
+company-contexts/
+supporting-materials/
+outputs/
+runs/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.xlsx
+*.rtf
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

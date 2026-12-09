@@ -1,0 +1,12 @@
+# TEMPLATE ONLY. This example cadence requires actual owner acceptance.
+[Unit]
+Description=Weekly ScaleBob discovery trigger
+
+[Timer]
+OnCalendar=Mon *-*-* 09:00:00 Asia/Kolkata
+AccuracySec=1min
+Persistent=false
+Unit=scalebob-discovery.service
+
+[Install]
+WantedBy=timers.target

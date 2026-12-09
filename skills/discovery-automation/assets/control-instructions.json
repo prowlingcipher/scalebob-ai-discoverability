@@ -1,0 +1,20 @@
+[
+  {
+    "instruction_id": "REPLACE-unique-decision-id",
+    "kind": "decision",
+    "action_key": "REPLACE exact current ledger key",
+    "binding": {
+      "action_key": "REPLACE exact current ledger key",
+      "revision": 1,
+      "fingerprint": "REPLACE exact reviewed fingerprint",
+      "evidence_digest": "REPLACE exact current evidence digest"
+    },
+    "decision": "revise",
+    "reviewer": "REPLACE actual person",
+    "reviewer_role": "founder",
+    "authority": "REPLACE actual instruction/reference",
+    "notes": "REPLACE actual version-specific decision; never auto-submit this template",
+    "synthetic": false,
+    "at": "REPLACE actual ISO timestamp with timezone"
+  }
+]

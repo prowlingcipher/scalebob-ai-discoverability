@@ -1,0 +1,12 @@
+{
+  "evidence_id": "X001",
+  "locator": "https://aster-relay.example/docs/export",
+  "publisher": "Aster Relay synthetic fixture",
+  "accessed_on": "2026-12-09",
+  "access_status": "supplied",
+  "snapshot_ref": "",
+  "sha256": "",
+  "evidence_excerpt": "Export checklist data. The CSV includes task_id, task_name and owner_name.",
+  "limitations": "Entirely fictional documentation fixture, not a public page.",
+  "attribution": "Toolkit-authored synthetic example; no real source or founder."
+}

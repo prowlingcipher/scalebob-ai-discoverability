@@ -1,0 +1,1240 @@
+{
+  "release": "0.1.0-rc.2",
+  "scope": "All included files and metadata; original asset provenance remains private; anonymous live-test outcome only.",
+  "files": [
+    {
+      "path": ".github/workflows/release-check.yml",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "AGENTS.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "BRAND-USE.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "README.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "SHA256SUMS.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "START-HERE.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "assets/reports/IBM-Plex-Mono-OFL.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "assets/reports/Manrope-OFL.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "assets/reports/NOTICE.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "assets/reports/ibm-plex-mono-medium.woff2",
+      "checks": [
+        "Exact approved asset bytes/hash; original decoded metadata retained privately",
+        "No extended/private WOFF2 metadata blocks"
+      ]
+    },
+    {
+      "path": "assets/reports/manrope-bold.woff2",
+      "checks": [
+        "Exact approved asset bytes/hash; original decoded metadata retained privately",
+        "No extended/private WOFF2 metadata blocks"
+      ]
+    },
+    {
+      "path": "assets/reports/manrope-extrabold.woff2",
+      "checks": [
+        "Exact approved asset bytes/hash; original decoded metadata retained privately",
+        "No extended/private WOFF2 metadata blocks"
+      ]
+    },
+    {
+      "path": "assets/reports/manrope-regular.woff2",
+      "checks": [
+        "Exact approved asset bytes/hash; original decoded metadata retained privately",
+        "No extended/private WOFF2 metadata blocks"
+      ]
+    },
+    {
+      "path": "assets/reports/provenance.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "assets/reports/report.css",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "assets/reports/scalebob-logo-dark.svg",
+      "checks": [
+        "Exact approved SVG; no active or external payload",
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "assets/reports/scalebob-logo-light.svg",
+      "checks": [
+        "Exact approved SVG; no active or external payload",
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "chat/README.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "chat/buyer-discovery-intelligence.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "chat/company-discoverability-context.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "chat/discovery-automation.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "chat/discovery-execution.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "chat/prompts.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/bootstrap-prompts.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/discovery-automation-quickstart.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/discovery-execution-quickstart.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/discovery-quickstart.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/grok-bot-deployment.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/private-distribution.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/publishing.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/report-design-system.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "docs/treg-setup.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/README.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/automation/README.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/README.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/input/buyer-prompts.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/input/chatgpt.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/input/citation-opportunities.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/input/findings.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/input/gemini.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/input/manual-branded.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/input/manual.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/input/source-snapshot.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/buyer-prompts.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/captures/O001.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/captures/O002.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/captures/O003.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/captures/O004.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/citation-opportunities.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/context/company-profile.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/context/evidence/fictional-materials.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/context/review-questions.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/context/sources.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/discovery-report.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/evidence/E001.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/findings.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/observations.jsonl",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/raw/0bf4376ea34267d8c017fb155c9c9c7a3f126aff49252b9874c1c9c33a5c6649.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/raw/150f3db464bb6590de52d677eeca0c26e8cd6c24b11c29cc0b27493bc3236bb1.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/raw/4eae62b2051ba6aad142f024bf80dd90a6adfe75bf96ebf9381a4ea6831ca4e7.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/raw/ceb2714f8ac9a1b8a8c15ddb68d4bf0b3d4dc962a7f3226deae1dbdd4c1a503a.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/reports/discovery-report-001.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/reports/discovery-report-002.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/worked/run-manifest.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/workshop/README.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/workshop/buyer-prompts.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/workshop/evidence/synthetic.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/discovery/workshop/question-research.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/README.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/action-plan.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/assets/A001-page-change.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/assets/A002-protocol.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/assets/A003-verification.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/assets/A004-pitch.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/evidence/X001.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/evidence/X001.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/evidence/X002.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/evidence/X002.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/execution/input/evidence/X003.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/fixtures/ambiguous-identity.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/revisions/approved/company-profile.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/revisions/approved/evidence/fictional-materials.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/revisions/approved/review-questions.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/revisions/approved/sources.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/revisions/maintained-draft/company-profile.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/revisions/maintained-draft/evidence/fictional-materials.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/revisions/maintained-draft/review-questions.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/revisions/maintained-draft/sources.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/sample-company/company-profile.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/sample-company/evidence/fictional-materials.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/sample-company/review-questions.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "examples/sample-company/sources.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "release/allowlist.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "release/file-audit.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/build_automation_chat_bundle.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/build_automation_example.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/build_chat_bundle.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/build_discovery_chat_bundle.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/build_execution_chat_bundle.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/build_execution_example.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_automation.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_brief.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_capture.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_comparison.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_contract.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_execution.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_intelligence.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_research.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/discovery_trigger.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/export_branded_report.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/report_presentation.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/validate_context.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "scripts/verify_release.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/SKILL.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/brief-input.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/buyer-prompts.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/citation-opportunities.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/discovery-report.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/findings.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/manual-capture.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/observations.jsonl",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/question-research.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/assets/run-manifest.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/references/collection.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/references/contract.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/references/execution-modes.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/references/interpretation.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/references/question-research.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/buyer-discovery-intelligence/references/workflow.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/company-discoverability-context/SKILL.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/company-discoverability-context/assets/company-profile.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/company-discoverability-context/assets/review-questions.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/company-discoverability-context/assets/sources.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/company-discoverability-context/references/evidence-standard.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/company-discoverability-context/references/founder-validation.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/company-discoverability-context/references/research-protocol.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/SKILL.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/assets/adapter.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/assets/automation-policy.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/assets/control-instructions.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/assets/job.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/assets/manual-receipt.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/assets/scalebob-discovery.service",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/assets/scalebob-discovery.timer",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/references/agent-entry.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/references/contract.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/references/scheduling.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-automation/references/workflow.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/SKILL.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/assets/action-plan.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/assets/decisions.jsonl",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/assets/evidence-record.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/assets/evidence-register.csv",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/assets/source-verification-request.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/references/asset-standards.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/references/contract.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "skills/discovery-execution/references/workflow.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_bundle.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_discovery_automation.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_discovery_capture.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_discovery_execution.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_discovery_packaging.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_discovery_research.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_discovery_workflow.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_packaging.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_release_verification.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_report_presentation.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "tests/test_validate_context.py",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "third-party-licenses/marketingskills-MIT.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "validation/README.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "validation/clean-install.json",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "validation/privacy-and-licensing.md",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    },
+    {
+      "path": "validation/regression.txt",
+      "checks": [
+        "Full text scan: private company/account/credential/history/source-repository identifiers",
+        "Public reusable/synthetic purpose and licensing reviewed"
+      ]
+    }
+  ]
+}

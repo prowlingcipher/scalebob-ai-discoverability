@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "workspace": "/absolute/private/company/workspace",
+  "synthetic": false,
+  "accepted_by": "REPLACE actual operator",
+  "authorization_ref": "REPLACE actual bounded runner authorization",
+  "runner": {
+    "kind": "agent",
+    "argv": ["/absolute/path/to/approved-agent", "REPLACE supported stdin options"],
+    "cwd": "/absolute/path/to/toolkit",
+    "timeout_seconds": 3600,
+    "model_cost_authorization_ref": "REPLACE actual separate model/subscription authority"
+  }
+}

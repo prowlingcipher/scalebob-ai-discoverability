@@ -1,0 +1,88 @@
+{
+  "fixture_notice": "Entirely synthetic schema fixture; no provider call or actual engine answer.",
+  "request": {
+    "endpoint_id": "cloro.ai-search.chatgpt.scrape",
+    "params": {
+      "prompt": "What handoff checklist tools should a small UK B2B onboarding team consider?",
+      "country": "GB",
+      "include": {
+        "markdown": true,
+        "html": true
+      },
+      "disableWebSearch": false
+    }
+  },
+  "started_at": "2026-12-09T00:00:00Z",
+  "finished_at": "2026-12-09T00:00:01Z",
+  "elapsed_ms": 1000,
+  "response": {
+    "structuredContent": {
+      "endpoint_id": "cloro.ai-search.chatgpt.scrape",
+      "call_id": "synthetic-chatgpt",
+      "status": 200,
+      "cost_usd": 0,
+      "body": {
+        "success": true,
+        "result": {
+          "text": "I recommend Handoff Harbor for teams that need guided assignment. Aster Relay is a candidate when named task owners and CSV export are sufficient; verify limitations.",
+          "markdown": "I recommend Handoff Harbor for teams that need guided assignment. Aster Relay is a candidate when named task owners and CSV export are sufficient; verify limitations.\n\n[Guide](https://guide.example/onboarding?utm_source=fixture)\n\n![Logo](https://images.example/harbor.svg)",
+          "sources": [
+            {
+              "position": 1,
+              "label": "Synthetic onboarding guide",
+              "url": "https://guide.example/onboarding?utm_source=fixture",
+              "footnote": false
+            },
+            {
+              "position": 2,
+              "label": "Synthetic logo asset",
+              "url": "https://images.example/harbor.svg",
+              "footnote": true
+            }
+          ],
+          "citationPills": [
+            {
+              "url": "https://guide.example/onboarding?utm_source=fixture",
+              "label": "Synthetic onboarding guide",
+              "position": 1,
+              "citationPillId": 0
+            },
+            {
+              "url": "https://images.example/harbor.svg",
+              "label": "Synthetic logo asset",
+              "position": 2,
+              "citationPillId": 0
+            }
+          ],
+          "html": "https://capture.example/chatgpt.html",
+          "model": null,
+          "entities": [
+            {
+              "type": "software",
+              "name": "Handoff Harbor"
+            },
+            {
+              "type": "software",
+              "name": "Aster Relay"
+            }
+          ],
+          "followUpForm": {
+            "questions": [
+              {
+                "label": "Preferred workflow?",
+                "options": [
+                  {
+                    "label": "Guided",
+                    "selected": true
+                  }
+                ]
+              }
+            ],
+            "submitLabel": "Continue",
+            "followUpPrompt": "Fixture only; never submit."
+          }
+        }
+      }
+    }
+  }
+}
